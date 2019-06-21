@@ -1,4 +1,3 @@
-# Examples of PED results
 ## Gene disruptions in CRSPR/Cas9 treated mice detected by the bidirectional method
 
 Short-reads of a mouse androgen receptor gene targeted by the improved CRISPR/Cas9 system were analyzed by the bidirectional method, and deletions longer than 50 bp were detected in the target gene as well as the other regions of the mouse genome. The target is chromosome X around 98,150,120. Very large insertions and deletions may be false-positive, because of appearance of coincidental same sequence by mutation.
