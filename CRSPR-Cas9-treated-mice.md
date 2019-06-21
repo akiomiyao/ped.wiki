@@ -5,7 +5,7 @@ Short-reads of a mouse androgen receptor gene targeted by the improved CRISPR/Ca
 
 Sequence: https://www.ncbi.nlm.nih.gov/Traces/study/?acc=ERP004393
 
-Reference: Iyer, V. *et al.* Off-target mutations are rare in Cas9-modified mice. Nat. Methods 12, 479 (2015).
+Reference: [Iyer, V. *et al.* Off-target mutations are rare in Cas9-modified mice. Nat. Methods 12, 479 (2015).](https://www.nature.com/articles/nmeth.3408)
 
 | Accession | Junction by 5' to 3' alignment |             | Junction by 3' to 5' alignment |             |    Type   |         Size | GRCm38 |     | Target |     | Genotype | Sequence between junction                                |
 |-----------|:------------------------------:|------------:|:------------------------------:|------------:|:---------:|-------------:|:------:|:---:|:------:|:---:|:--------:|----------------------------------------------------------|
