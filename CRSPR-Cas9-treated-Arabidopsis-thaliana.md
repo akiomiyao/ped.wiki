@@ -1,4 +1,3 @@
-# Examples of PED results
 ## Gene disruptions in CRSPR/Cas9 treated *Arabidopsis thaliana* detected by the bidirectional method
 Short-read sequences of multiple disruption lines for the GOLVEN gene family of *Arabidopsis thaliana* were analyzed by the bidirectional method.
 
