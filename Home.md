@@ -1,4 +1,4 @@
-# Examples of PED results
+# Examples of PED result
 
 [CRSPR Cas9 treated *Arabidopsis thaliana*](https://github.com/akiomiyao/ped/wiki/CRSPR-Cas9-treated-Arabidopsis-thaliana)
 
