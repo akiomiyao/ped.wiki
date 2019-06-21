@@ -4,7 +4,7 @@ Short-read sequences of multiple disruption lines for the GOLVEN gene family of 
 
 Sequence: https://www.ncbi.nlm.nih.gov/sra/?term=SRR3441822
 
-Reference: Peterson, B. A. *et al.* Genome-wide assessment of efficiency and specificity in CRISPR/Cas9 mediated multiple site targeting in *Arabidopsis.* PLoS ONE 11, e0162169 (2016).
+Reference: [Peterson, B. A. *et al.* Genome-wide assessment of efficiency and specificity in CRISPR/Cas9 mediated multiple site targeting in *Arabidopsis.* PLoS ONE 11, e0162169 (2016).](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0162169)
 
 |     Gene    | Junction by 5' to 3' alignment |            | Junction by 3' to 5' alignment |            |      Type     |  Size  | Reference |     | SRR3441822 |     | Genotype |  Sequence between junction |
 |:-----------:|:------------------------------:|-----------:|:------------------------------:|-----------:|:-------------:|:------:|:---------:|:---:|:----------:|:---:|:--------:|:--------------------------:|
