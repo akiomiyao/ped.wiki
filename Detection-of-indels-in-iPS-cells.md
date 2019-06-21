@@ -4,7 +4,7 @@ In a comparison between a male sample in the Personal Genome Project Caucasian, 
 
 Sequence: PGP1 https://www.ncbi.nlm.nih.gov/sra/?term=SRX337951, PGP1-iPS https://www.ncbi.nlm.nih.gov/sra/?term=SRR101449
 
-Reference: Gore, A. *et al.* Somatic coding mutations in human induced pluripotent stem cells. Nature 471, 63–67 (2011).
+Reference: [Gore, A. *et al.* Somatic coding mutations in human induced pluripotent stem cells. Nature 471, 63–67 (2011).](https://www.nature.com/articles/nature09805)
 
 | Junction by 5' to 3' alignment |             | Junction by 3' to 5' alignment |             |    Type   |    Size | PGP1 |     | PGP1iPS |     | Genotype | Sequence between junction |
 |:------------------------------:|------------:|:------------------------------:|------------:|:---------:|--------:|:----:|:---:|:-------:|:---:|:--------:|---------------------------|
