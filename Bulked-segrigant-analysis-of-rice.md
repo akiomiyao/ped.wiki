@@ -1,5 +1,4 @@
-# Bulked segrigant analysis of rice
-
+## Introduction  
 Heading date of *japonica* rice, *e.g.* Nipponbare, heads early in short day condition.  
 Heading date of *indica* rice, *e.g.* Kathalath, heads late. 
   
