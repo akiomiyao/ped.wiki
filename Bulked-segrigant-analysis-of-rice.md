@@ -1,6 +1,7 @@
 ## Introduction  
-Heading date of *japonica* rice, *e.g.* Nipponbare, heads early in short day condition.  
-Heading date of *indica* rice, *e.g.* Kathalath, heads late. 
+Rice senses day length and switches to heading phase.  
+*Japonica* rice, *e.g.* Nipponbare, heads early in short day condition.  
+*Indica* rice, *e.g.* Kathalath, heads late. 
   
 Dr. Ogiso-Tanaka selected F2 individuals showing early and late heading from the backcross imbread line (BIL-55) between Nipponbare and Kathalath. Fastq sequence data of bulked DNA from 'early' individuals and 'late' individuals are  
 Early1: ftp://ftp.ddbj.nig.ac.jp/ddbj_database/dra/fastq/DRA004/DRA004492/DRX050903  
