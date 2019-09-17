@@ -32,7 +32,7 @@ perl bidirectional.pl early late IRGSP1.0
 ## Results
 **The segment for early heading on short arm of chromosome 6 followed by the segment for late heading were detected.**  
 The delta-SNP plot is https://tos.nias.affrc.go.jp/~miyao/ped/delta.png  
-The row data of bidirectional method is https://tos.nias.affrc.go.jp/~miyao/ped/early.txt.gz  
+The raw data of bidirectional method is https://tos.nias.affrc.go.jp/~miyao/ped/early.txt.gz  
 
 ## Reference
 Ogiso-Tanaka E, Tanaka T, Tanaka K, Nonoue Y, Sasaki T, Fushimi E, Koide Y,
