@@ -32,6 +32,8 @@ perl bidirectional.pl early late IRGSP1.0
 ## Results
 **The segment for early heading on short arm of chromosome 6 followed by the segment for late heading were detected.**  
 The delta-SNP plot is https://tos.nias.affrc.go.jp/~miyao/ped/delta.png  
+Size of rice genome sequence is 373245519 bp. X-axis of the plot is 1000 pixels.  
+The Y-axis shows difference of SNP counts (Late minus Early) per one pixel (373245 bp).  
 The raw data of bidirectional method is https://tos.nias.affrc.go.jp/~miyao/ped/early.txt.gz  
 
 ## Reference
