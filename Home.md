@@ -4,6 +4,8 @@
 
 [Bulked segrigant analysis of rice](https://github.com/akiomiyao/ped/wiki/Bulked-segrigant-analysis-of-rice)
 
+[Somatic SNPs in cancer detected by k-mer method](https://tos.nias.affrc.go.jp/~miyao/ped/Cancer_somatic_SNP.htm)
+
 [CRSPR Cas9 treated *Arabidopsis thaliana*](https://github.com/akiomiyao/ped/wiki/CRSPR-Cas9-treated-Arabidopsis-thaliana)
 
 [CRSPR Cas9 treated mice](https://github.com/akiomiyao/ped/wiki/CRSPR-Cas9-treated-mice)
