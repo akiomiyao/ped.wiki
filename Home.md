@@ -4,6 +4,8 @@
 
 [Somatic SNPs in cancer detected by *k*-mer method](https://tos.nias.affrc.go.jp/~miyao/ped/Cancer_somatic_SNP.htm)
 
+[Somatic Structural variations in cancer detected by bidirectional alignment method](https://tos.nias.affrc.go.jp/~miyao/ped/Cancer_somatic_indel.htm)
+
 [CRSPR Cas9 treated *Arabidopsis thaliana*](https://github.com/akiomiyao/ped/wiki/CRSPR-Cas9-treated-Arabidopsis-thaliana)
 
 [CRSPR Cas9 treated mice](https://github.com/akiomiyao/ped/wiki/CRSPR-Cas9-treated-mice)
