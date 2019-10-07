@@ -21,6 +21,9 @@ hostname > /etc/torque/server_name
 Edit /var/lib/torque/mom_priv/config  
 vi /var/lib/torque/mom_priv/config   
 Change to localhost to hostname (e.g. s01)  
+$pbsserver localhost  
+to  
+$pbsserver s01  
 ```
 systemctl start munge
 systemctl start trqauthd
