@@ -13,5 +13,5 @@
 [Detection of indels in iPS cells](https://github.com/akiomiyao/ped/wiki/Detection-of-indels-in-iPS-cells)  
 
 ***
-
-# [Trouble shooting of PED](https://github.com/akiomiyao/ped/wiki/Trouble-Shooting-of-PED)
+[Install of Torque grid engne](https://github.com/akiomiyao/ped/wiki/Install-of-Torque)  
+[Trouble shooting of PED](https://github.com/akiomiyao/ped/wiki/Trouble-Shooting-of-PED)
