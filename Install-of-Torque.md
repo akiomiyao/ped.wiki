@@ -1,4 +1,4 @@
-## This is an example of installing of Torque grid engine for a stand alone machine
+## This is an example of installing of Torque grid engine for a stand alone machine of CentOS 7
 
 Before the install and setup, change to superuser account.
 
