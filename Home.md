@@ -10,6 +10,9 @@
 
 [Detection of indels in iPS cells](https://github.com/akiomiyao/ped/wiki/Detection-of-indels-in-iPS-cells)  
 
+### Demonstration of PED
+[Demonstration of analysis of human](https://github.com/akiomiyao/ped/wiki/Demonstration-of-analysis-of-human)  
+
 ### Useful information
 [Install of Torque grid engne](https://github.com/akiomiyao/ped/wiki/Install-of-Torque)  
 [Trouble shooting of PED](https://github.com/akiomiyao/ped/wiki/Trouble-Shooting-of-PED)
