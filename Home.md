@@ -1,4 +1,4 @@
-## Examples of PED result
+### Examples of PED result
 
 [Bulked segrigant analysis of rice](https://github.com/akiomiyao/ped/wiki/Bulked-segrigant-analysis-of-rice)
 
@@ -10,6 +10,6 @@
 
 [Detection of indels in iPS cells](https://github.com/akiomiyao/ped/wiki/Detection-of-indels-in-iPS-cells)  
 
-***
+### Useful information
 [Install of Torque grid engne](https://github.com/akiomiyao/ped/wiki/Install-of-Torque)  
 [Trouble shooting of PED](https://github.com/akiomiyao/ped/wiki/Trouble-Shooting-of-PED)
