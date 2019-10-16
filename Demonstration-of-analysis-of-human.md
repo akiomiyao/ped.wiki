@@ -1,16 +1,21 @@
 ```
 git clone https://github.com/akiomiyao/ped.git
 cd ped
-perl qsub_mkref.pl hg38 # for computer cluster
-# perl mkref.pl hg38 # for standalone machine
+# for computer cluster
+perl qsub_mkref.pl hg38
 perl download.pl ERR194146 # Father
 perl download.pl ERR194147 # Mother
 perl download.pl ERR194152 # Son
 perl qsub_bidirectional.pl ERR194146 default hg38
 perl qsub_bidirectional.pl ERR194147 default hg38
 perl qsub_bidirectional.pl ERR194152 default hg38
-# perl bidirectional.pl ERR194146 default hg38 # for standalone machine
-# perl bidirectional.pl ERR194147 default hg38 # for standalone machine
-# perl bidirectional.pl ERR194152 default hg38 # for standalone machine
 
+# for standalone machine
+perl mkref.pl hg38
+perl download.pl ERR194146 # Father
+perl download.pl ERR194147 # Mother
+perl download.pl ERR194152 # Son
+perl bidirectional.pl ERR194146 default hg38
+perl bidirectional.pl ERR194147 default hg38
+perl bidirectional.pl ERR194152 default hg38
 ```
