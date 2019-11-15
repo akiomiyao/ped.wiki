@@ -1,5 +1,6 @@
 ## PED stops at sort command
-The sort command may almost all memory.  
+The sort command with default setting may use almost all memory.  
+During the sorting, execution of other process which require large memory causes the freeze of sort.   
 The sort option -S can limit the memory usage.  
 Try to specify ‘-S 1M’ for sort command in 'common.pl'.  
 Sometimes, Gnu sort freezes in the case of 100M or more buffer size.  
