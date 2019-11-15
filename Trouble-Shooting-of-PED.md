@@ -1,7 +1,10 @@
 ## PED stops at sort command
-The sort command may almost all memory or may make too many temporary files.  
+The sort command may almost all memory.  
 The sort option -S can limit the memory usage.  
-Try to add ‘-S 100M’ for all sort command.
+Try to specify ‘-S 1M’ for sort command in 'common.pl'.  
+Sometimes, Gnu sort freezes in the case of 100M or more buffer size.  
+FreeBSD sort is no problem for specify '-S 100M'.  
+Comparison of 1M and 10M options, '-S 1M' is faster than '-S 10M', but makes a lot of temporally files.    
 
 ## PED doesn’t run on computer cluster
 The script for launcher of qsub is for ‘Torque’ job scheduler.  
