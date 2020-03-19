@@ -1,14 +1,7 @@
 ## PED stops at sort command
-The sort command with default setting may use almost all memory.  
-During the sorting, execution of other process which require large memory causes the freeze of sort.   
-The sort option -S can limit the memory usage.  
-Sometimes, Gnu sort freezes in the case of 100M or more buffer size.  
-
-FreeBSD sort is no problem with '-S 100M' option.  
-Comparison of 1M and 10M options, '-S 1M' is faster than '-S 10M', but makes a lot of temporally files.  
-
-In the current version, default value for sort is '-S 1M' in 'common.pl'.  
-The setting works well with Gnu sort in Linux system.  
+In the case of running ped.pl, number of threads is too much.  
+Because one thread opens 64 files or more for sorting sequences, 14 threads may be maximum for Linux with default settings.  
+If ped.pl terminated abnormally and you find intermediate files for sorting, reducing number of threads to 8 or less is recommended. 
 
 ## PED doesn’t run on computer cluster
 The script for launcher of qsub is for ‘Torque’ job scheduler.  
@@ -18,6 +11,6 @@ If your nodes of cluster can not find perl path, specify the perl path in qsub c
 For example,  
 qsub -S /usr/bin/perl -jc M.c8 -v target=target,ref=reference,margin=5 align.pl  
 
-## Memory requirement
+## Memory and disk requirement
 For analysis of human genome, 8 GB memory is enough.  
-But for huge genome like as Wheat, at least 16GB memory is required. 32 GB is enough.
+The ped.pl makes huge numbers of intermediate files, keeping 1TB or more disk space is recommended for comparison of human sequence.  
