@@ -27,7 +27,7 @@ mv DRR056227_1.fastq.bz2 DRR056227_2.fastq.bz2 DRR056228_1.fastq.bz2 DRR056228_2
 ```   
 3. Run the script of bidirectional method.  
 ```
-perl bidirectional.pl early late IRGSP1.0  
+perl ped.pl targert=early,control=late,ref=IRGSP1.0  
 ```
 ## Results
 **The segment for early heading on short arm of chromosome 6 followed by the segment for late heading were detected.**  
