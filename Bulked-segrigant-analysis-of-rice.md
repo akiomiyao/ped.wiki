@@ -12,12 +12,9 @@ Late3: ftp://ftp.ddbj.nig.ac.jp/ddbj_database/dra/fastq/DRA004/DRA004492/DRX0509
 Late4: ftp://ftp.ddbj.nig.ac.jp/ddbj_database/dra/fastq/DRA004/DRA004492/DRX050908  
 
 ## Methods
-1. In the ped directory,  
+Download fastq files from the ftp site.
 ```
-perl mkref.pl IRGSP1.0  
-```
-2. Download fastq files from the ftp site.
-```
+cd ped
 mkdir early
 mkdir early/read
 mkdir late
@@ -25,7 +22,7 @@ mkdir late/read
 mv DRR056225_1.fastq.bz2 DRR056225_2.fastq.bz2 DRR056226_1.fastq.bz2 DRR056226_2.fastq.bz2 early/read
 mv DRR056227_1.fastq.bz2 DRR056227_2.fastq.bz2 DRR056228_1.fastq.bz2 DRR056228_2.fastq.bz2 DRR056229_1.fastq.bz2 DRR056229_2.fastq.bz2 DRR056230_1.fastq.bz2 DRR056230_2.fastq.bz2 late/read
 ```   
-3. Run the script of bidirectional method.  
+Run the script of bidirectional method.  
 ```
 perl ped.pl targert=early,control=late,ref=IRGSP1.0  
 ```
